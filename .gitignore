@@ -1,0 +1,8 @@
+# Compiled executable
+main.exe
+
+# Temporary files
+*.tmp
+
+# Backup files
+*.bak
