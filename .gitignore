@@ -1,8 +1,14 @@
-# Compiled executable
+# Compiled executables
 main.exe
+tests.exe
+gcc_test.exe
 
 # Temporary files
 *.tmp
+gcc-log.txt
 
 # Backup files
 *.bak
+
+# Object files
+*.o
